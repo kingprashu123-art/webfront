@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="grad-resume" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#FFC107"/>
+      <stop offset="1" stop-color="#FFD54A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#grad-resume)"/>
+  <g transform="translate(100,120)" fill="#000" opacity="0.08">
+    <rect x="0" y="0" width="400" height="500" rx="12"/>
+    <line x1="30" y1="50" x2="370" y2="50" stroke="#000" stroke-width="20" opacity="0.06"/>
+    <line x1="30" y1="100" x2="370" y2="100" stroke="#000" stroke-width="16" opacity="0.05"/>
+    <line x1="30" y1="140" x2="300" y2="140" stroke="#000" stroke-width="16" opacity="0.05"/>
+    <line x1="30" y1="200" x2="370" y2="200" stroke="#000" stroke-width="14" opacity="0.05"/>
+    <rect x="500" y="80" width="300" height="200" rx="15" opacity="0.08"/>
+  </g>
+  <text x="600" y="750" font-family="Inter, Arial, sans-serif" font-size="26" fill="#000" text-anchor="middle" font-weight="600">Resume & Interview Prep</text>
+</svg>

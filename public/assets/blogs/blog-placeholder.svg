@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="grad-blog" x1="0" x2="1">
+      <stop offset="0" stop-color="#FFC107"/>
+      <stop offset="1" stop-color="#FFD54A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#grad-blog)"/>
+  <g transform="translate(100,100)" fill="#000" opacity="0.08">
+    <rect x="0" y="0" width="500" height="350" rx="15"/>
+    <rect x="520" y="30" width="350" height="40" rx="8"/>
+    <line x1="520" y1="90" x2="870" y2="90" stroke="#000" stroke-width="12" opacity="0.05"/>
+    <line x1="520" y1="120" x2="870" y2="120" stroke="#000" stroke-width="12" opacity="0.05"/>
+    <line x1="520" y1="150" x2="800" y2="150" stroke="#000" stroke-width="12" opacity="0.05"/>
+  </g>
+  <text x="600" y="750" font-family="Inter, Arial, sans-serif" font-size="24" fill="#000" text-anchor="middle" font-weight="500">Blog Article (placeholder)</text>
+</svg>

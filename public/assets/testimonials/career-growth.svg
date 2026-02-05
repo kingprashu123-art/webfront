@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="grad-testimonial" x1="0" x2="1">
+      <stop offset="0" stop-color="#FFD54A"/>
+      <stop offset="1" stop-color="#FFC107"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#grad-testimonial)"/>
+  <g transform="translate(200,150)" fill="#000" opacity="0.07">
+    <circle cx="200" cy="200" r="100"/>
+    <path d="M 50 400 L 150 300 L 250 400 L 200 500 Z"/>
+    <rect x="350" y="250" width="250" height="200" rx="15"/>
+  </g>
+  <text x="600" y="750" font-family="Inter, Arial, sans-serif" font-size="24" fill="#000" text-anchor="middle" font-weight="500">Career Growth Story (placeholder)</text>
+</svg>

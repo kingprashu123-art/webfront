@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#FFD54A"/>
+      <stop offset="1" stop-color="#FFC107"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <g transform="translate(120,120)" fill="#000">
+    <rect x="0" y="0" width="960" height="560" rx="20" fill="#fff" opacity="0.06"/>
+    <g transform="translate(40,40)">
+      <circle cx="80" cy="80" r="60" fill="#fff" opacity="0.12"/>
+      <rect x="160" y="40" width="640" height="160" rx="12" fill="#fff" opacity="0.08"/>
+      <rect x="160" y="220" width="420" height="120" rx="12" fill="#fff" opacity="0.06"/>
+    </g>
+  </g>
+  <text x="600" y="720" font-family="Inter, Arial, sans-serif" font-size="28" fill="#000" text-anchor="middle">Phase 1 — 1:1 Mentorship (placeholder)</text>
+</svg>

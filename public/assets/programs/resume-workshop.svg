@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="grad-program" x1="0" x2="1">
+      <stop offset="0" stop-color="#FFC107"/>
+      <stop offset="1" stop-color="#FFD54A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#grad-program)"/>
+  <g transform="translate(150,150)" fill="#000" opacity="0.08">
+    <circle cx="150" cy="150" r="120"/>
+    <rect x="400" y="50" width="400" height="300" rx="20"/>
+    <path d="M 50 500 Q 200 400 350 500 T 650 500" stroke="#000" stroke-width="30" fill="none" opacity="0.06"/>
+  </g>
+  <text x="600" y="750" font-family="Inter, Arial, sans-serif" font-size="24" fill="#000" text-anchor="middle" font-weight="500">Course Program (placeholder)</text>
+</svg>

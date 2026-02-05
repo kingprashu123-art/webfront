@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="grad-placement" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#FFD54A"/>
+      <stop offset="1" stop-color="#FFC107"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#grad-placement)"/>
+  <g transform="translate(120,100)" fill="#000" opacity="0.08">
+    <circle cx="180" cy="180" r="110"/>
+    <circle cx="500" cy="140" r="90" opacity="0.7"/>
+    <circle cx="750" cy="200" r="95" opacity="0.7"/>
+    <rect x="250" y="380" width="650" height="200" rx="18" opacity="0.08"/>
+  </g>
+  <text x="600" y="750" font-family="Inter, Arial, sans-serif" font-size="26" fill="#000" text-anchor="middle" font-weight="600">Placement Assistance</text>
+</svg>

@@ -1,0 +1,10 @@
+.get-started-text h2 {
+  color: #000000;
+  font-weight: 700;
+}
+
+.get-started-text p {
+  color: #000000;
+  font-size: 16px;
+  margin-top: 0.5rem;
+}

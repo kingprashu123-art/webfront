@@ -1,0 +1,15 @@
+.get-started-modal,
+.get-started-modal * {
+  color: #000000 !important;
+}
+
+.get-started-modal input::placeholder,
+.get-started-modal textarea::placeholder,
+.get-started-modal select::placeholder {
+  color: #000000 !important;
+  opacity: 1 !important;
+}
+
+.get-started-modal .text-black {
+  color: #000000 !important;
+}
